@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    cursor: none !important;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #050505;
+    color: #ffffff;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 20px currentColor;
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+}
